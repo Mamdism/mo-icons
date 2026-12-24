@@ -6,7 +6,7 @@
 
 ![Animated icons preview](assets/preview.gif)
 
-[Website](https://mouikit.xyz) · [Full UI kits](https://mouikit.xyz/store)
+[Website](https://mouikit.xyz?utm_source=github&utm_medium=readme&utm_campaign=mo-icons) · [Full UI kits](https://mouikit.xyz/store?utm_source=github&utm_medium=readme&utm_campaign=mo-icons)
 
 </div>
 
@@ -41,7 +41,7 @@ import '@mo-ui-kit/icons/styles.css';
 
 ## Want the whole interface?
 
-These icons come from **Mo Ui Kit**: liquid glass UI kits for AI, CRM, shop and finance apps, in Figma and React. [See the kits →](https://mouikit.xyz)
+These icons come from **Mo Ui Kit**: liquid glass UI kits for AI, CRM, shop and finance apps, in Figma and React. [See the kits →](https://mouikit.xyz?utm_source=github&utm_medium=readme&utm_campaign=mo-icons)
 
 ## Licence
 
