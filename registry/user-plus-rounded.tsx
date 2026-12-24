@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const UserPlusRoundedIcon = /* @__PURE__ */ createIcon("user-plus-rounded", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><circle pathLength=\"1\" cx=\"12\" cy=\"6\" r=\"4\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" stroke-linejoin=\"round\" d=\"M17 16.6666V19.3333\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" stroke-linejoin=\"round\" d=\"M15.666 18L18.3327 18\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:3\" d=\"M21 18C21 20.2091 19.2091 22 17 22C15.8869 22 14.8799 21.5453 14.1548 20.8115C13.4408 20.089 13 19.096 13 18C13 15.8976 14.6221 14.174 16.683 14.0124C16.7876 14.0042 16.8933 14 17 14C19.2091 14 21 15.7909 21 18Z\"/><path pathLength=\"1\" class=\"mo-k\" d=\"M16.683 14.0124C15.4431 13.3838 13.8093 13.002 12.019 13.002C8.14253 13.002 5 14.7924 5 17.001C5 19.2096 8.14253 21 12.019 21C12.7637 21 13.4813 20.934 14.1548 20.8115\"/></g>", "draw");

@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const UmbrellaOffIcon = /* @__PURE__ */ createIcon("umbrella-off", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" d=\"M15.4558 12H21.524C21.787 12 22.0002 11.7868 22.0002 11.5238C22.0002 6.264 17.7362 2 12.4764 2H11.524C9.7809 2 8.1471 2.4683 6.7417 3.2859\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" d=\"M4.7895 4.78955C3.066 6.51295 2 8.89395 2 11.5239C2 11.7869 2.2132 12.0001 2.4762 12.0001H12\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" d=\"M12 12V20C12 21.1046 11.1046 22 10 22C8.8954 22 8 21.1046 8 20V19\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:3\" d=\"M16.9146 12C16.6355 9.2887 15.5545 2 12.0003 2C10.4518 2 9.3728 3.3836 8.625 5.1693\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:4\" d=\"M7.79054 7.79053C7.39554 9.41873 7.18764 11.0128 7.08594 12\"/><path pathLength=\"1\" class=\"mo-k\" d=\"M2 2L22 22\"/></g>", "draw");

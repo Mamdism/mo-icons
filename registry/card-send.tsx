@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const CardSendIcon = /* @__PURE__ */ createIcon("card-send", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" stroke-linejoin=\"round\" d=\"M19 20V14M17 16L19 14L21 16\"/><path pathLength=\"1\" class=\"mo-k\" d=\"M14 20H10C6.22876 20 4.34315 20 3.17157 18.8284C2 17.6569 2 15.7712 2 12C2 8.22876 2 6.34315 3.17157 5.17157C4.34315 4 6.22876 4 10 4H14C17.7712 4 19.6569 4 20.8284 5.17157C22 6.34315 22 8.22876 22 12\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" d=\"M10 16H6\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" d=\"M13 16H12.5\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:3\" d=\"M2 10L22 10\"/></g>", "draw");

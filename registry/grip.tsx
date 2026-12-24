@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const GripIcon = /* @__PURE__ */ createIcon("grip", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><circle pathLength=\"1\" class=\"mo-k\" cx=\"12.016\" cy=\"19\" r=\".75\"/><circle pathLength=\"1\" cx=\"12.016\" cy=\"12\" r=\".75\"/><circle pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" cx=\"12\" cy=\"5\" r=\".75\"/><circle pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" cx=\"5.008\" cy=\"19\" r=\".75\"/><circle pathLength=\"1\" class=\"mo-d\" style=\"--ii:3\" cx=\"5.008\" cy=\"12\" r=\".75\"/><circle pathLength=\"1\" class=\"mo-d\" style=\"--ii:4\" cx=\"4.992\" cy=\"5\" r=\".75\"/><circle pathLength=\"1\" class=\"mo-d\" style=\"--ii:5\" cx=\"19.008\" cy=\"19\" r=\".75\"/><circle pathLength=\"1\" class=\"mo-d\" style=\"--ii:6\" cx=\"19.008\" cy=\"12\" r=\".75\"/><circle pathLength=\"1\" class=\"mo-d\" style=\"--ii:6\" cx=\"18.992\" cy=\"5\" r=\".75\"/></g>", "draw");

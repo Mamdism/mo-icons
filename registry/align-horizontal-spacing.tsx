@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const AlignHorizontalSpacingIcon = /* @__PURE__ */ createIcon("align-horizontal-spacing", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" d=\"M3 2L3 22\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" d=\"M21 2L21 22\"/><path pathLength=\"1\" class=\"mo-k\" d=\"M16 8V16C16 17.8856 16 18.8284 15.4142 19.4142C14.8284 20 13.8856 20 12 20C10.1144 20 9.17157 20 8.58579 19.4142C8 18.8284 8 17.8856 8 16L8 8C8 6.11438 8 5.17157 8.58579 4.58579C9.17157 4 10.1144 4 12 4C13.8856 4 14.8284 4 15.4142 4.58579C16 5.17157 16 6.11438 16 8Z\"/></g>", "draw");

@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const ClosetIcon = /* @__PURE__ */ createIcon("closet", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" d=\"M19 22V21.5M5 22V21.5\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" d=\"M12 21V2\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" d=\"M15 8V10\"/><path pathLength=\"1\" class=\"mo-k\" d=\"M10 21H14C17.7712 21 19.6569 21 20.8284 19.8284C22 18.6569 22 16.7712 22 13V10C22 6.22876 22 4.34315 20.8284 3.17157C19.6569 2 17.7712 2 14 2H10C6.22876 2 4.34315 2 3.17157 3.17157C2 4.34315 2 6.22876 2 10V13C2 16.7712 2 18.6569 3.17157 19.8284C4.34315 21 6.22876 21 10 21Z\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:3\" d=\"M2 8H12\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:4\" d=\"M2 15H22\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:5\" d=\"M15 18L17 18\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:6\" d=\"M7 18L9 18\"/></g>", "draw");

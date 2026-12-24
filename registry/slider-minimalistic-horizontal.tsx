@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const SliderMinimalisticHorizontalIcon = /* @__PURE__ */ createIcon("slider-minimalistic-horizontal", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" class=\"mo-k\" d=\"M22 12C22 14.8284 22 16.2426 21.1213 17.1213C20.2426 18 18.8284 18 16 18H8C5.17157 18 3.75736 18 2.87868 17.1213C2 16.2426 2 14.8284 2 12C2 9.17157 2 7.75736 2.87868 6.87868C3.75736 6 5.17157 6 8 6L16 6C18.8284 6 20.2426 6 21.1213 6.87868C22 7.75736 22 9.17157 22 12Z\"/><path pathLength=\"1\" d=\"M4.5 3L19.5 3\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" d=\"M4.5 21L19.5 21\"/></g>", "draw");

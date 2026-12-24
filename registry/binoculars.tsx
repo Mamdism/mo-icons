@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const BinocularsIcon = /* @__PURE__ */ createIcon("binoculars", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" class=\"mo-k\" d=\"M7.00007 2H8.73372C9.83829 2 10.0001 2.89543 10.0001 4V20C10.0001 21.1046 9.10464 22 8.00007 22H4.00007C2.8955 22 2.00007 21.1046 2.00007 20C2.00007 20 1.84226 16.9462 2.00007 15C2.35991 10.5619 4.7696 5.22135 5.00007 4C5.23053 2.77865 5.50007 2 7.00007 2Z\"/><path pathLength=\"1\" d=\"M17.0002 2H15.2665C14.162 2 14.0002 2.89543 14.0002 4V20C14.0002 21.1046 14.8956 22 16.0002 22H20.0002C21.1047 22 22.0002 21.1046 22.0002 20C22.0002 20 22.158 16.9462 22.0002 15C21.6403 10.5619 19.2306 5.22135 19.0002 4C18.7697 2.77865 18.5002 2 17.0002 2Z\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" d=\"M14 15H10\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" d=\"M9.99986 19H1.9601M22.0397 19H14.0002\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:3\" d=\"M14 9H10\"/></g>", "draw");

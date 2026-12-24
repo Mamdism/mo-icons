@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const Microphone2OffIcon = /* @__PURE__ */ createIcon("microphone-2-off", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" d=\"M15.0002 15.0001C14.1645 15.6279 13.1257 15.9999 12 15.9999C9.2386 15.9999 7 13.7613 7 10.9999V7.99994C7 7.68694 7.0288 7.38074 7.0838 7.08374\"/><path pathLength=\"1\" d=\"M8.20312 4.7471C9.12012 3.6776 10.4811 3 12.0004 3C14.7618 3 17.0004 5.2386 17.0004 8V11C17.0004 11.7456 16.8372 12.453 16.5446 13.0886\"/><path pathLength=\"1\" d=\"M13.5 8H17\"/><path pathLength=\"1\" d=\"M14.4551 11H16.9995\"/><path pathLength=\"1\" d=\"M7 8H8\"/><path pathLength=\"1\" d=\"M7 11H9\"/><path pathLength=\"1\" d=\"M19.9995 10V11C19.9995 12.5806 19.5411 14.0541 18.75 15.2949\"/><path pathLength=\"1\" d=\"M17.1349 17.1349C15.7454 18.2991 13.9546 19 12 19C7.5817 19 4 15.4183 4 11V10\"/><path pathLength=\"1\" d=\"M12 19V22\"/><path pathLength=\"1\" d=\"M2 2L22 22\"/></g>", "float");

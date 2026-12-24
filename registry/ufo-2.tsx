@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const Ufo2Icon = /* @__PURE__ */ createIcon("ufo-2", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" d=\"M16.9716 7.20715L17 7.21093C19.989 7.93257 22 9.28138 22 10.8262C22 13.1313 17.5228 14.9999 12 14.9999C6.47715 14.9999 2 13.1313 2 10.8262C2 9.28138 4.01099 7.93257 7 7.21093L7.02863 7.20557\"/><path pathLength=\"1\" d=\"M12 9C15.1898 9 16.3862 8.4684 16.8003 8.18039C16.9458 8.07918 17 7.90601 17 7.72876C17 5.11714 14.8829 3 12.2712 3H11.7288C9.11714 3 7 5.11714 7 7.72876C7 7.90601 7.0542 8.07918 7.19972 8.18039C7.6138 8.4684 8.81016 9 12 9Z\"/><path pathLength=\"1\" d=\"M12 21V18\"/><path pathLength=\"1\" d=\"M18 20V17\"/><path pathLength=\"1\" d=\"M6 20V17\"/><path pathLength=\"1\" stroke-linejoin=\"round\" d=\"M16.9999 11.0059H17\"/><path pathLength=\"1\" stroke-linejoin=\"round\" d=\"M11.9877 12H11.9878\"/><path pathLength=\"1\" stroke-linejoin=\"round\" d=\"M6.98816 11.001H6.98826\"/></g>", "float");

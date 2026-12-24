@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const BodyShapeMinimalisticIcon = /* @__PURE__ */ createIcon("body-shape-minimalistic", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" class=\"mo-k\" stroke-linejoin=\"round\" d=\"M20 2C20 2 18 6.68839 18 10.5714C18 11.8147 18.426 12.855 19 13.8912C19.6606 15.0836 20.5171 16.2704 21.1457 17.7543C21.6446 18.932 22 20.2968 22 22\"/><path pathLength=\"1\" stroke-linejoin=\"round\" d=\"M4 2C4 2 6 6.68839 6 10.5714C6 11.8147 5.57398 12.855 5.00001 13.8912C4.33945 15.0836 3.48291 16.2704 2.85426 17.7543C2.35537 18.932 2 20.2968 2 22\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" d=\"M6 13H18\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" d=\"M12 22C12.5 20.5 15 17.5 21 17.5\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:3\" d=\"M12 22C11.5 20.5 9 17.5 3 17.5\"/></g>", "draw");

@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const BanknoteCheckIcon = /* @__PURE__ */ createIcon("banknote-check", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" class=\"mo-k\" d=\"M14.8167 19H9C6.1911 19 4.7866 19 3.7777 18.3259C3.341 18.034 2.966 17.659 2.6741 17.2223C2 16.2134 2 14.8089 2 12C2 9.1911 2 7.7866 2.6741 6.7777C2.966 6.341 3.341 5.966 3.7777 5.6741C4.7866 5 6.1911 5 9 5H15C17.8089 5 19.2134 5 20.2223 5.6741C20.659 5.966 21.034 6.341 21.3259 6.7777C22 7.7866 22 9.1911 22 12C22 12.1366 22 12.2699 21.9999 12.4\"/><path pathLength=\"1\" d=\"M12 9C13.6569 9 15 10.3431 15 12C15 13.6569 13.6569 15 12 15C10.3431 15 9 13.6569 9 12C9 10.3431 10.3431 9 12 9Z\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" d=\"M5.5 15V9\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" d=\"M18.5 14.3629V9\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:3\" d=\"M17.5 17.35L19.1 18.95L22 15.55\"/></g>", "draw");

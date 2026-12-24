@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const WiFiOffIcon = /* @__PURE__ */ createIcon("wi-fi-off", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" d=\"M8.66699 15.8931C10.5079 13.9061 13.4927 13.9061 15.3337 15.8931\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" d=\"M5.33301 12.2948C6.56791 10.9619 8.06021 10.076 9.63721 9.63721\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" d=\"M12.8066 9.35132C14.9437 9.54832 17.0305 10.5295 18.6659 12.2947\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:3\" d=\"M2 8.69722C3.1345 7.47272 4.4137 6.49972 5.7783 5.77832\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:4\" d=\"M8.23145 4.77559C12.9769 3.36469 18.2709 4.67189 22.0002 8.69719\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:5\" d=\"M12.0176 19.4641H12.0177\"/><path pathLength=\"1\" class=\"mo-k\" d=\"M2 2L22 22\"/></g>", "draw");

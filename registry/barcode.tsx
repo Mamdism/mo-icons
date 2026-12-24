@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const BarcodeIcon = /* @__PURE__ */ createIcon("barcode", "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path pathLength=\"1\" stroke-linecap=\"round\" d=\"M12.3164 18.9785L12.3164 4.97852\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" stroke-linecap=\"round\" d=\"M5.53906 18.9785L5.53906 4.97852\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" stroke-linecap=\"round\" d=\"M15.2217 18.9785L15.2217 4.97852\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:3\" stroke-linecap=\"round\" d=\"M22 18.978L22 4.97803\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:4\" stroke-linecap=\"round\" d=\"M2.63379 18.9785L2.63379 4.97852\"/><rect pathLength=\"1\" class=\"mo-k\" width=\".968\" height=\"14.043\" x=\"8.444\" y=\"4.957\" rx=\".484\"/><rect pathLength=\"1\" class=\"mo-d\" style=\"--ii:5\" width=\".968\" height=\"14.043\" x=\"18.127\" y=\"4.935\" rx=\".484\"/></g>", "draw");

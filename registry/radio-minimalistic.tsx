@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const RadioMinimalisticIcon = /* @__PURE__ */ createIcon("radio-minimalistic", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" class=\"mo-k\" d=\"M10 22H14C17.7712 22 19.6569 22 20.8284 20.8284C22 19.6569 22 17.7712 22 14C22 10.2288 22 8.34315 20.8284 7.17157C19.6569 6 17.7712 6 14 6H10C6.22876 6 4.34315 6 3.17157 7.17157C2 8.34315 2 10.2288 2 14C2 17.7712 2 19.6569 3.17157 20.8284C4.34315 22 6.22876 22 10 22Z\"/><circle pathLength=\"1\" cx=\"8\" cy=\"14\" r=\"3\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" d=\"M13.5 11H19\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" d=\"M13.5 14H19\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:3\" d=\"M13.5 17H19\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:4\" d=\"M6.5 6L15 2\"/></g>", "draw");

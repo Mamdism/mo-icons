@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const ColourTuningIcon = /* @__PURE__ */ createIcon("colour-tuning", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" d=\"M14.5 12H22M2 12H9.5\"/><path pathLength=\"1\" class=\"mo-k\" d=\"M20.0002 15.6842C20.0002 19 17.7345 22 16.0002 22C13.7315 22 12.0723 18.8421 12.0723 12C12.0723 5.15791 10.4128 1.99985 8.14404 1.99985C6.40978 1.99985 4.14404 4.99985 4.14404 8.31564\"/></g>", "draw");

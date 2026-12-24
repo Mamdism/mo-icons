@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const BranchingPathsUpIcon = /* @__PURE__ */ createIcon("branching-paths-up", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" class=\"mo-k\" d=\"M12 22C7.28595 22 4.92893 22 3.46447 20.5355C2 19.0711 2 16.714 2 12C2 7.28595 2 4.92893 3.46447 3.46447C4.92893 2 7.28595 2 12 2C16.714 2 19.0711 2 20.5355 3.46447C22 4.92893 22 7.28595 22 12C22 16.714 22 19.0711 20.5355 20.5355C19.0711 22 16.714 22 12 22Z\"/><path pathLength=\"1\" stroke-linejoin=\"round\" d=\"M16 8H18M16.5 6.5L18 8L16.5 9.5\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" d=\"M16 8C13.7909 8 12 9.79086 12 12V18\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" stroke-linejoin=\"round\" d=\"M8 8H6M7.5 6.5L6 8L7.5 9.5\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:3\" d=\"M8 8C10.2091 8 12 9.79086 12 12V18\"/></g>", "draw");

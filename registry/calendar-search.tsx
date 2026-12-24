@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const CalendarSearchIcon = /* @__PURE__ */ createIcon("calendar-search", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" class=\"mo-k\" d=\"M22 13.75V11.75C22 7.97876 22 6.09315 20.8284 4.92157C19.6569 3.75 17.7712 3.75 14 3.75H10C6.22876 3.75 4.34315 3.75 3.17157 4.92157C2 6.09315 2 7.97876 2 11.75V13.75C2 17.5212 2 19.4069 3.17157 20.5784C4.34315 21.75 6.22876 21.75 10 21.75H14\"/><circle pathLength=\"1\" cx=\"18\" cy=\"17.75\" r=\"3\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" d=\"M20.1213 19.8713L21.9999 21.75\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" d=\"M2.03516 8.75H21.965\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:3\" d=\"M7 3.78496V2.25\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:4\" d=\"M17 3.78496V2.25\"/></g>", "draw");

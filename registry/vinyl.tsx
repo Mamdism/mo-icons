@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const VinylIcon = /* @__PURE__ */ createIcon("vinyl", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><circle pathLength=\"1\" cx=\"12\" cy=\"12\" r=\"3\"/><path pathLength=\"1\" d=\"M21.9506 12.9999C21.4489 18.0533 17.1853 21.9999 12 21.9999C6.47715 21.9999 2 17.5228 2 11.9999C2 6.81459 5.94668 2.55104 11 2.04932\"/><path pathLength=\"1\" stroke-linejoin=\"round\" d=\"M15 11.9997V2.45752C18.1101 3.43433 20.5654 5.88965 21.5422 8.99972\"/></g>", "spin");

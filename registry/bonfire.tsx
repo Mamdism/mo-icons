@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const BonfireIcon = /* @__PURE__ */ createIcon("bonfire", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" class=\"mo-k\" d=\"M11.6 15C13.7333 15 18 13.7615 18 8.80745C18 5.776 16.1512 3.5774 14.4009 2.2646C13.503 1.59108 12.3529 2.28965 12.3529 3.38896C12.3529 4.13169 12.1424 5.36614 11.5596 6.27998C10.8777 7.34944 9.75127 6.421 9.57296 5.17624C9.48354 4.55201 8.79638 4.29388 8.26099 4.65274C7.20839 5.35826 6 6.71017 6 8.80745C6 13.7615 9.73333 15 11.6 15Z\"/><path pathLength=\"1\" d=\"M20 15L4 22\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" d=\"M4 15L9 17.1875M14.5 19.5938L20 22\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" d=\"M15 10C14.8 10.6667 13.92 12 12 12\"/></g>", "draw");

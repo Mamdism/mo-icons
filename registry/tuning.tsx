@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const TuningIcon = /* @__PURE__ */ createIcon("tuning", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><g class=\"mo-h\" style=\"--ix:0px;--iy:-5px\"><path pathLength=\"1\" d=\"M14 14.5C14 12.8431 15.3431 11.5 17 11.5C18.6568 11.5 20 12.8431 20 14.5C20 16.1569 18.6568 17.5 17 17.5C15.3431 17.5 14 16.1569 14 14.5Z\"/></g><g class=\"mo-h\" style=\"--ix:0px;--iy:5px\"><path pathLength=\"1\" d=\"M3.99998 9.5C3.99998 11.1569 5.34312 12.5 6.99998 12.5C8.65683 12.5 9.99998 11.1569 9.99998 9.5C9.99998 7.84315 8.65683 6.5 6.99998 6.5C5.34312 6.5 3.99998 7.84315 3.99998 9.5Z\"/></g><path class=\"mo-l\" style=\"--ia:7;--ib:2\" d=\"M16.96 2L16.96 9\"/><path class=\"mo-l\" style=\"--ia:7;--ib:2\" d=\"M6.96 22L6.96 15\"/><path class=\"mo-l\" style=\"--ia:2;--ib:7\" d=\"M16.96 22L16.96 15\"/><path class=\"mo-l\" style=\"--ia:2;--ib:7\" d=\"M6.96 2L6.96 9\"/></g>", "parts");

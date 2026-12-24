@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const BranchingPathsDownIcon = /* @__PURE__ */ createIcon("branching-paths-down", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" class=\"mo-k\" d=\"M12 22C7.28595 22 4.92893 22 3.46447 20.5355C2 19.0711 2 16.714 2 12C2 7.28595 2 4.92893 3.46447 3.46447C4.92893 2 7.28595 2 12 2C16.714 2 19.0711 2 20.5355 3.46447C22 4.92893 22 7.28595 22 12C22 16.714 22 19.0711 20.5355 20.5355C19.0711 22 16.714 22 12 22Z\"/><path pathLength=\"1\" stroke-linejoin=\"round\" d=\"M16 16.5H18M16.5 18L18 16.5L16.5 15\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" d=\"M16 16.5C13.7909 16.5 12 14.7091 12 12.5V6.5\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" stroke-linejoin=\"round\" d=\"M8 16.5H6M7.5 18L6 16.5L7.5 15\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:3\" d=\"M8 16.5C10.2091 16.5 12 14.7091 12 12.5V6.5\"/></g>", "draw");

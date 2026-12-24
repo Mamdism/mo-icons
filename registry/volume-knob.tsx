@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const VolumeKnobIcon = /* @__PURE__ */ createIcon("volume-knob", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><circle pathLength=\"1\" class=\"mo-k\" cx=\"12\" cy=\"12\" r=\"5\"/><path pathLength=\"1\" d=\"M12 7V11\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" stroke-linejoin=\"round\" d=\"M6 6H6.0001\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" stroke-linejoin=\"round\" d=\"M6 18H6.0001\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:3\" stroke-linejoin=\"round\" d=\"M3.5 12H3.5001\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:4\" stroke-linejoin=\"round\" d=\"M20.5 12H20.5001\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:5\" stroke-linejoin=\"round\" d=\"M18 18H18.0001\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:6\" stroke-linejoin=\"round\" d=\"M18 6H18.0001\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:6\" stroke-linejoin=\"round\" d=\"M12 3.5H12.0001\"/></g>", "draw");

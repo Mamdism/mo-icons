@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const UserIdIcon = /* @__PURE__ */ createIcon("user-id", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><circle pathLength=\"1\" cx=\"9\" cy=\"9\" r=\"2\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" d=\"M13 15C13 16.1046 13 17 9 17C5 17 5 16.1046 5 15C5 13.8954 6.79086 13 9 13C11.2091 13 13 13.8954 13 15Z\"/><path pathLength=\"1\" class=\"mo-k\" d=\"M10 20H14C17.7712 20 19.6569 20 20.8284 18.8284C22 17.6569 22 15.7712 22 12C22 8.22876 22 6.34315 20.8284 5.17157C19.6569 4 17.7712 4 14 4H10C6.22876 4 4.34315 4 3.17157 5.17157C2 6.34315 2 8.22876 2 12C2 15.7712 2 17.6569 3.17157 18.8284C4.34315 20 6.22876 20 10 20Z\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" d=\"M19 12H15\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:3\" d=\"M19 9H14\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:4\" d=\"M19 15H16\"/></g>", "draw");

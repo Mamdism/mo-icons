@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const BarChairIcon = /* @__PURE__ */ createIcon("bar-chair", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" class=\"mo-k\" d=\"M8.93963 2.25496L8.54207 2.32168C6.30192 2.69766 4.75731 4.72857 5.0315 6.93751L5.04953 7.08273C5.11452 7.6063 5.56847 8 6.10719 8H17.8928C18.4315 8 18.8855 7.6063 18.9505 7.08273L18.9685 6.93751C19.2427 4.72857 17.6981 2.69766 15.4579 2.32168L15.0604 2.25496C13.0349 1.91501 10.9651 1.91501 8.93963 2.25496Z\"/><path pathLength=\"1\" d=\"M9 8L6 22\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" d=\"M15 8L18 22\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" d=\"M17 17H7\"/></g>", "draw");

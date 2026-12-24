@@ -1,0 +1,22 @@
+{
+  "name": "@mo-ui-kit/icons",
+  "version": "0.1.0",
+  "description": "1,735 animated Solar icons for React. Plain SVG and CSS, no animation library.",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "sideEffects": ["*.css"],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js", "require": "./dist/index.cjs" },
+    "./styles.css": "./dist/styles.css"
+  },
+  "files": ["dist", "src", "LICENSE", "README.md"],
+  "repository": { "type": "git", "url": "git+https://github.com/Mamdism/mo-icons.git" },
+  "homepage": "https://mouikit.xyz",
+  "keywords": ["react", "icons", "animated-icons", "solar", "svg"],
+  "scripts": { "build": "tsup && cp src/styles.css dist/styles.css", "prepare": "npm run build", "registry": "node scripts/registry.mjs" },
+  "peerDependencies": { "react": ">=18" },
+  "devDependencies": { "@types/react": "^19", "react": "^19", "tsup": "^9.0.0", "typescript": "^6.0.3" }
+}

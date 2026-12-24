@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const Tuning3Icon = /* @__PURE__ */ createIcon("tuning-3", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><g class=\"mo-h\" style=\"--ix:0px;--iy:-2px\"><circle pathLength=\"1\" cx=\"12\" cy=\"12\" r=\"2\"/></g><g class=\"mo-h\" style=\"--ix:0px;--iy:-4px\"><circle pathLength=\"1\" cx=\"20\" cy=\"14\" r=\"2\"/></g><g class=\"mo-h\" style=\"--ix:0px;--iy:4px\"><circle pathLength=\"1\" cx=\"4\" cy=\"10\" r=\"2\"/></g><path class=\"mo-l\" style=\"--ia:3;--ib:1\" d=\"M12 5L12 8\"/><path class=\"mo-l\" style=\"--ia:5;--ib:1\" d=\"M20 5L20 10\"/><path class=\"mo-l\" style=\"--ia:5;--ib:1\" d=\"M4 19L4 14\"/><path class=\"mo-l\" style=\"--ia:3;--ib:5\" d=\"M12 19L12 14\"/><path class=\"mo-l\" style=\"--ia:1;--ib:5\" d=\"M20 19L20 14\"/><path class=\"mo-l\" style=\"--ia:1;--ib:5\" d=\"M4 5L4 10\"/></g>", "parts");

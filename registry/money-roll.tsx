@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const MoneyRollIcon = /* @__PURE__ */ createIcon("money-roll", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" class=\"mo-k\" d=\"M22 12C22 14.8089 22 16.2134 21.3259 17.2223C21.034 17.659 20.659 18.034 20.2223 18.3259C19.2134 19 17.8089 19 15 19H9C6.19108 19 4.78661 19 3.77772 18.3259C3.34096 18.034 2.96596 17.659 2.67412 17.2223C2 16.2134 2 14.8089 2 12C2 9.19108 2 7.78661 2.67412 6.77772C2.96596 6.34096 3.34096 5.96596 3.77772 5.67412C4.78661 5 6.19108 5 9 5L15 5C17.8089 5 19.2134 5 20.2223 5.67412C20.659 5.96596 21.034 6.34096 21.3259 6.77772C22 7.78661 22 9.19108 22 12Z\"/><path pathLength=\"1\" d=\"M9 15C7.34315 15 6 13.6569 6 12C6 10.3431 7.34315 9 9 9\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" d=\"M15 9C16.6569 9 18 10.3431 18 12C18 13.6569 16.6569 15 15 15\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" d=\"M9 5V18.5\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:3\" d=\"M15 5V18.5\"/></g>", "draw");

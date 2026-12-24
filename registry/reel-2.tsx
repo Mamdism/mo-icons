@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const Reel2Icon = /* @__PURE__ */ createIcon("reel-2", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><circle pathLength=\"1\" class=\"mo-k\" cx=\"12\" cy=\"12\" r=\"10\"/><path pathLength=\"1\" d=\"M12 22L22 22\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" d=\"M12 9C13.6569 9 15 10.3431 15 12C15 13.6569 13.6569 15 12 15C10.3431 15 9 13.6569 9 12C9 10.3431 10.3431 9 12 9Z\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" stroke-linejoin=\"round\" d=\"M12 5.5H12.0001\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:3\" stroke-linejoin=\"round\" d=\"M18.5 12H18.5001\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:4\" stroke-linejoin=\"round\" d=\"M12 18.5H12.0001\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:5\" stroke-linejoin=\"round\" d=\"M5.5 12H5.5001\"/></g>", "draw");

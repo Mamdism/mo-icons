@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const NotebookIcon = /* @__PURE__ */ createIcon("notebook", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" class=\"mo-k\" d=\"M9 22H15C17.8284 22 19.2426 22 20.1213 21.1213C21 20.2426 21 18.8284 21 16V8C21 5.17157 21 3.75736 20.1213 2.87868C19.2426 2 17.8284 2 15 2H9C6.17157 2 4.75736 2 3.87868 2.87868C3 3.75736 3 5.17157 3 8V16C3 18.8284 3 20.2426 3.87868 21.1213C4.75736 22 6.17157 22 9 22Z\"/><path pathLength=\"1\" d=\"M8 2.5V22\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" d=\"M2 12H4\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" d=\"M2 16H4\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:3\" d=\"M2 8H4\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:4\" d=\"M11.5 6.5H16.5\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:5\" d=\"M11.5 10H16.5\"/></g>", "draw");

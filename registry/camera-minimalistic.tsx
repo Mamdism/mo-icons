@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const CameraMinimalisticIcon = /* @__PURE__ */ createIcon("camera-minimalistic", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><circle pathLength=\"1\" cx=\"12\" cy=\"13\" r=\"3\"/><path pathLength=\"1\" class=\"mo-k\" d=\"M14.0001 20H10.0001C7.19117 20 5.78671 20 4.77782 19.3259C4.34106 19.034 3.96605 18.659 3.67422 18.2223C3.0001 17.2134 3.0001 15.8089 3.0001 13L3.0001 12.9981C3.0001 10.1905 3.0001 8.78661 3.67407 7.77794C3.96591 7.34118 4.34091 6.96618 4.77767 6.67434C5.78656 6.00022 7.19103 6.00022 9.99995 6.00022H14C16.8089 6.00022 18.2133 6.00022 19.2222 6.67434C19.659 6.96618 20.034 7.34118 20.3258 7.77794C21 8.78683 21.0001 10.1911 21.0001 13C21.0001 15.8089 21.0001 17.2134 20.326 18.2223C20.0341 18.659 19.6591 19.034 19.2224 19.3259C18.2135 20 16.809 20 14.0001 20Z\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" d=\"M18 10H17.5\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" d=\"M15 3H9\"/></g>", "draw");

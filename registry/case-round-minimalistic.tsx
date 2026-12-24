@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const CaseRoundMinimalisticIcon = /* @__PURE__ */ createIcon("case-round-minimalistic", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" class=\"mo-k\" d=\"M10 22H14C17.7712 22 19.6569 22 20.8284 20.8284C22 19.6569 22 17.7712 22 14C22 10.2288 22 8.34315 20.8284 7.17157C19.6569 6 17.7712 6 14 6H10C6.22876 6 4.34315 6 3.17157 7.17157C2 8.34315 2 10.2288 2 14C2 17.7712 2 19.6569 3.17157 20.8284C4.34315 22 6.22876 22 10 22Z\"/><path pathLength=\"1\" d=\"M8 11V13\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" d=\"M16 11V13\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" d=\"M9.1709 4C9.58273 2.83481 10.694 2 12.0002 2C13.3064 2 14.4177 2.83481 14.8295 4\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:3\" d=\"M21.6764 8.70569L21.5959 8.75806C18.6394 10.6798 17.1334 11.6587 15.5611 12.1472C13.2421 12.8677 10.7592 12.8677 8.44021 12.1472C6.85371 11.6543 5.3321 10.6716 2.32227 8.71517\"/></g>", "draw");

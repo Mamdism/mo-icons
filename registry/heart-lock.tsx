@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const HeartLockIcon = /* @__PURE__ */ createIcon("heart-lock", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" d=\"M17 7C17 3.68629 15.0125 2 12 2C8.98754 2 7 3.68629 7 7\"/><path pathLength=\"1\" d=\"M12 12V14.5\"/><path pathLength=\"1\" stroke-linejoin=\"round\" d=\"M9.26556 20.6154C6.61748 18.5943 3 16.3364 3 12.0992C3 7.86196 7.95014 4.85701 12 8.93062C16.0499 4.85701 21 7.86196 21 12.0992C21 16.3364 17.3825 18.5943 14.7344 20.6154C13.8 21.3285 12.9 22 12 22C11.1 22 10.2 21.3285 9.26556 20.6154Z\"/></g>", "beat");

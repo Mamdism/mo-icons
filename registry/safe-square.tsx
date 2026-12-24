@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const SafeSquareIcon = /* @__PURE__ */ createIcon("safe-square", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" class=\"mo-k\" d=\"M12 22C7.28595 22 4.92893 22 3.46447 20.5355C2 19.0711 2 16.714 2 12C2 7.28595 2 4.92893 3.46447 3.46447C4.92893 2 7.28595 2 12 2C16.714 2 19.0711 2 20.5355 3.46447C22 4.92893 22 7.28595 22 12C22 16.714 22 19.0711 20.5355 20.5355C19.0711 22 16.714 22 12 22Z\"/><path pathLength=\"1\" d=\"M6 7L6 17\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" d=\"M14 15C12.3431 15 11 13.6569 11 12C11 10.3431 12.3431 9 14 9C15.6569 9 17 10.3431 17 12C17 13.6569 15.6569 15 14 15Z\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" d=\"M16.5 9.5L18 8\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:3\" d=\"M10 16L11.5 14.5\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:4\" d=\"M11.5 9.5L10 8\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:5\" d=\"M18 16L16.5 14.5\"/></g>", "draw");

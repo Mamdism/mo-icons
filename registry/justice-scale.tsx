@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const JusticeScaleIcon = /* @__PURE__ */ createIcon("justice-scale", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" d=\"M12 2.5V21.5\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:1\" d=\"M7.5 21.5H16.5\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:2\" d=\"M4.75 6H19.25\"/><path pathLength=\"1\" class=\"mo-k\" d=\"M2 13.5L4.75 6L7.5 13.5\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:3\" d=\"M16.5 13.5L19.25 6L22 13.5\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:4\" d=\"M2 13.5H7.5C7.5 15.0188 6.2688 16.25 4.75 16.25C3.2312 16.25 2 15.0188 2 13.5Z\"/><path pathLength=\"1\" class=\"mo-d\" style=\"--ii:5\" d=\"M16.5 13.5H22C22 15.0188 20.7688 16.25 19.25 16.25C17.7312 16.25 16.5 15.0188 16.5 13.5Z\"/></g>", "draw");

@@ -1,0 +1,102 @@
+/* Mo Ui Kit animated icons
+   Solar Icons (Linear) by 480 Design, CC BY 4.0. Animation layer by Mo Ui Kit.
+   Triggers: hover (icon or any ancestor with .mo-icon-trigger), loop, mount, active, none.
+   Its variables start with --i so a page's own --x or --r can't reach them.
+   Marks inside an icon: .mo-p plays a keyframe, .mo-h moves while hovered and glides back,
+   .mo-l is a slider rail, .mo-k is the outline that stays put while the rest is drawn. */
+
+.mo-icon { display: inline-block; flex: none; vertical-align: middle; overflow: visible; }
+.mo-icon :is(.mo-icon-g, .mo-p, .mo-h) { transform-box: view-box; transform-origin: 50% 50%; }
+.mo-icon :is(path, circle, rect, line, ellipse, polyline, polygon):not(.mo-l) { stroke-dasharray: none; }
+.mo-icon .mo-l { stroke-dasharray: var(--ia) 99; }
+
+.mo-icon[data-anim="ring"]   { --mo-a: mo-i-ring;   --mo-d: 0.8s; }
+.mo-icon[data-anim="ring"] .mo-icon-g { transform-origin: 50% 12%; }
+.mo-icon[data-anim="spin"]   { --mo-a: mo-i-spin;   --mo-d: 0.8s; }
+.mo-icon[data-anim="wiggle"] { --mo-a: mo-i-wiggle; --mo-d: 0.6s; }
+.mo-icon[data-anim="bounce"] { --mo-a: mo-i-bounce; --mo-d: 0.7s; }
+.mo-icon[data-anim="rise"]   { --mo-a: mo-i-rise;   --mo-d: 0.7s; }
+.mo-icon[data-anim="nudge"]  { --mo-a: mo-i-nudge;  --mo-d: 0.6s; }
+.mo-icon[data-anim="nudge-left"] { --mo-a: mo-i-nudge-l; --mo-d: 0.6s; }
+.mo-icon[data-anim="fly"]    { --mo-a: mo-i-fly;    --mo-d: 0.8s; }
+.mo-icon[data-anim="pop"]    { --mo-a: mo-i-pop;    --mo-d: 0.5s; }
+.mo-icon[data-anim="beat"]   { --mo-a: mo-i-beat;   --mo-d: 0.9s; }
+.mo-icon[data-anim="shake"]  { --mo-a: mo-i-shake;  --mo-d: 0.5s; }
+.mo-icon[data-anim="tilt"]   { --mo-a: mo-i-tilt;   --mo-d: 0.7s; }
+.mo-icon[data-anim="blink"]  { --mo-a: mo-i-blink;  --mo-d: 0.5s; }
+.mo-icon[data-anim="float"]  { --mo-a: mo-i-float;  --mo-d: 1.4s; }
+.mo-icon[data-anim="flip"]   { --mo-a: mo-i-flip;   --mo-d: 0.7s; }
+.mo-icon[data-anim="draw"]   { --mo-a: mo-i-draw;   --mo-d: 0.9s; }
+
+/* what plays the animation */
+.mo-icon[data-trigger="hover"]:hover,
+.mo-icon-trigger:is(:hover, :focus-visible) .mo-icon[data-trigger="hover"],
+.mo-icon[data-trigger="mount"],
+.mo-icon[data-active="true"] { --mo-n: var(--mo-a); --mo-it: 1; }
+.mo-icon[data-trigger="loop"] { --mo-n: var(--mo-a); --mo-it: infinite; }
+
+/* the whole icon */
+.mo-icon:not([data-anim="draw"], [data-anim="parts"]) .mo-icon-g {
+  animation: var(--mo-n, none) var(--mo-d, 0.6s) var(--mo-ease, ease) var(--mo-it, 1) both;
+}
+
+/* one piece of it */
+.mo-icon[data-anim="parts"][data-trigger="hover"]:hover .mo-p,
+.mo-icon-trigger:is(:hover, :focus-visible) .mo-icon[data-anim="parts"][data-trigger="hover"] .mo-p,
+.mo-icon[data-anim="parts"]:is([data-trigger="mount"], [data-trigger="loop"], [data-active="true"]) .mo-p {
+  animation: var(--pa) var(--pd, 0.6s) var(--mo-ease, ease) calc(var(--ii, 0) * 80ms) var(--mo-it, 1) both;
+}
+.mo-icon .mo-h { transition: transform 0.45s var(--mo-ease, ease); }
+.mo-icon .mo-l { transition: stroke-dasharray 0.45s var(--mo-ease, ease); }
+.mo-icon[data-anim="parts"][data-trigger="hover"]:hover .mo-h,
+.mo-icon-trigger:is(:hover, :focus-visible) .mo-icon[data-anim="parts"][data-trigger="hover"] .mo-h,
+.mo-icon[data-anim="parts"][data-active="true"] .mo-h { transform: translate(var(--ix, 0), var(--iy, 0)) rotate(var(--ir, 0deg)); }
+.mo-icon[data-anim="parts"][data-trigger="hover"]:hover .mo-l,
+.mo-icon-trigger:is(:hover, :focus-visible) .mo-icon[data-anim="parts"][data-trigger="hover"] .mo-l,
+.mo-icon[data-anim="parts"][data-active="true"] .mo-l { stroke-dasharray: var(--ib) 99; }
+.mo-icon[data-anim="parts"]:is([data-trigger="mount"], [data-trigger="loop"]) .mo-h { animation: mo-i-hold 1.8s var(--mo-ease, ease) var(--mo-it, 1); }
+.mo-icon[data-anim="parts"]:is([data-trigger="mount"], [data-trigger="loop"]) .mo-l { animation: mo-i-rail 1.8s var(--mo-ease, ease) var(--mo-it, 1); }
+
+/* line drawing: the outline stays, each line inside runs out and comes back in */
+.mo-icon[data-anim="draw"][data-trigger="hover"]:hover :is(path, circle, rect, line, ellipse, polyline, polygon):not(.mo-k, .mo-l),
+.mo-icon-trigger:is(:hover, :focus-visible) .mo-icon[data-anim="draw"][data-trigger="hover"] :is(path, circle, rect, line, ellipse, polyline, polygon):not(.mo-k, .mo-l),
+.mo-icon[data-anim="draw"]:is([data-trigger="mount"], [data-trigger="loop"], [data-active="true"]) :is(path, circle, rect, line, ellipse, polyline, polygon):not(.mo-k, .mo-l) {
+  stroke-dasharray: 1 1.2;
+  animation: mo-i-draw var(--mo-d) var(--mo-ease, ease) calc(var(--ii, 0) * 70ms) var(--mo-it, 1) both;
+}
+.mo-icon[data-trigger="loop"][data-anim="draw"] { --mo-d: 2.4s; }
+
+@keyframes mo-i-ring { 0%,100% { transform: rotate(0); } 15% { transform: rotate(16deg); } 30% { transform: rotate(-14deg); } 45% { transform: rotate(10deg); } 60% { transform: rotate(-6deg); } 75% { transform: rotate(3deg); } }
+@keyframes mo-i-spin { from { transform: rotate(0); } to { transform: rotate(360deg); } }
+@keyframes mo-i-flip { from { transform: rotate(0); } to { transform: rotate(180deg); } }
+@keyframes mo-i-wiggle { 0%,100% { transform: rotate(0); } 25% { transform: rotate(-12deg) scale(1.06); } 60% { transform: rotate(8deg) scale(1.06); } }
+@keyframes mo-i-bounce { 0%,100% { transform: translateY(0); } 40% { transform: translateY(3px); } 70% { transform: translateY(-1px); } }
+@keyframes mo-i-rise { 0%,100% { transform: translateY(0); } 40% { transform: translateY(-3px); } 70% { transform: translateY(1px); } }
+@keyframes mo-i-nudge { 0%,100% { transform: translateX(0); } 45% { transform: translateX(3px); } }
+@keyframes mo-i-nudge-l { 0%,100% { transform: translateX(0); } 45% { transform: translateX(-3px); } }
+@keyframes mo-i-go { 0%,100% { transform: translate(0,0); } 45% { transform: translate(var(--ix), var(--iy)); } }
+@keyframes mo-i-fly { 0% { transform: translate(0,0); opacity: 1; } 45% { transform: translate(var(--if, 9px), calc(var(--if, 9px) * -1)); opacity: 0; } 46% { transform: translate(calc(var(--if, 9px) * -1), var(--if, 9px)); opacity: 0; } 100% { transform: translate(0,0); opacity: 1; } }
+@keyframes mo-i-pop { 0%,100% { transform: scale(1); } 40% { transform: scale(1.22) rotate(-6deg); } 70% { transform: scale(0.94); } }
+@keyframes mo-i-beat { 0%,100% { transform: scale(1); } 15% { transform: scale(1.2); } 30% { transform: scale(1); } 45% { transform: scale(1.14); } 60% { transform: scale(1); } }
+@keyframes mo-i-shake { 0%,100% { transform: translateX(0); } 20% { transform: translateX(-2px) rotate(-4deg); } 40% { transform: translateX(2px) rotate(4deg); } 60% { transform: translateX(-1.5px); } 80% { transform: translateX(1px); } }
+@keyframes mo-i-tilt { 0%,100% { transform: rotate(0); } 40% { transform: rotate(-16deg) translate(-1px,-1px); } }
+@keyframes mo-i-blink { 0%,100% { transform: scaleY(1); } 45% { transform: scaleY(0.1); } }
+@keyframes mo-i-float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-2.5px); } }
+@keyframes mo-i-needle { 0%,100% { transform: rotate(0); } 30% { transform: rotate(70deg); } 60% { transform: rotate(-24deg); } 82% { transform: rotate(8deg); } }
+@keyframes mo-i-snip { 0%,50%,100% { transform: rotate(0); } 25%,75% { transform: rotate(var(--is)); } }
+@keyframes mo-i-scan { 0%,100% { transform: translateY(0); } 25% { transform: translateY(-5px); } 75% { transform: translateY(5px); } }
+@keyframes mo-i-grow { 0%,100% { transform: scaleY(1); } 30% { transform: scaleY(0.35); } 75% { transform: scaleY(1.06); } }
+@keyframes mo-i-wave { 0%,100% { transform: scaleY(1); } 35% { transform: scaleY(0.4); } 70% { transform: scaleY(1.2); } }
+@keyframes mo-i-show { 0%,100% { opacity: 1; } 25%,40% { opacity: 0.12; } }
+@keyframes mo-i-hop { 0%,100% { transform: translateY(0); } 40% { transform: translateY(-2.5px); } }
+@keyframes mo-i-tile { 0%,100% { transform: scale(1); } 45% { transform: scale(0.84); } }
+@keyframes mo-i-hold { 0%,12%,88%,100% { transform: none; } 38%,62% { transform: translate(var(--ix, 0), var(--iy, 0)) rotate(var(--ir, 0deg)); } }
+@keyframes mo-i-rail { 0%,12%,88%,100% { stroke-dasharray: var(--ia) 99; } 38%,62% { stroke-dasharray: var(--ib) 99; } }
+@keyframes mo-i-draw { 0% { stroke-dashoffset: 0; } 35% { stroke-dashoffset: -1.1; } 35.01% { stroke-dashoffset: 1.1; } 100% { stroke-dashoffset: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .mo-icon :is(.mo-icon-g, .mo-p, .mo-h, path, circle, rect, line, ellipse, polyline, polygon) { animation: none !important; transition: none !important; }
+  .mo-icon .mo-h { transform: none !important; }
+  .mo-icon .mo-l { stroke-dasharray: var(--ia) 99 !important; }
+  .mo-icon :is(path, circle, rect, line, ellipse, polyline, polygon):not(.mo-l) { stroke-dasharray: none !important; }
+}

@@ -1,0 +1,5 @@
+// Solar Icons by 480 Design, CC BY 4.0. Animation by Mo Ui Kit (mouikit.xyz).
+import './mo-icons.css';
+import { createIcon } from './create-icon';
+
+export const MusicNotesIcon = /* @__PURE__ */ createIcon("music-notes", "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><path pathLength=\"1\" d=\"M12 19.5C12 20.8807 10.8807 22 9.5 22C8.11929 22 7 20.8807 7 19.5C7 18.1193 8.11929 17 9.5 17C10.8807 17 12 18.1193 12 19.5Z\"/><path pathLength=\"1\" d=\"M22 17.5C22 18.8807 20.8807 20 19.5 20C18.1193 20 17 18.8807 17 17.5C17 16.1193 18.1193 15 19.5 15C20.8807 15 22 16.1193 22 17.5Z\"/><path pathLength=\"1\" d=\"M22 8L12 12\"/><path pathLength=\"1\" d=\"M12 19V8.8475C12 7.55704 12 6.9118 12.335 6.40841C12.67 5.90502 13.2652 5.6559 14.4556 5.15766L16.4556 4.32057C18.9626 3.27128 20.2161 2.74663 21.1081 3.34022C22 3.93381 22 5.29268 22 8.01042V17.1538\"/><path pathLength=\"1\" d=\"M7 11V6.5V2\"/><circle pathLength=\"1\" cx=\"4.5\" cy=\"10.5\" r=\"2.5\"/><path pathLength=\"1\" d=\"M10 5C8.75736 5 7 4.07107 7 2\"/></g>", "float");
