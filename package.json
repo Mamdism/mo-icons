@@ -16,7 +16,7 @@
   "repository": { "type": "git", "url": "git+https://github.com/Mamdism/mo-icons.git" },
   "homepage": "https://mouikit.xyz",
   "keywords": ["react", "icons", "animated-icons", "solar", "svg"],
-  "scripts": { "build": "tsup && cp src/styles.css dist/styles.css", "prepare": "npm run build", "registry": "node scripts/registry.mjs" },
+  "scripts": { "build": "tsup && cp src/styles.css dist/styles.css", "prepare": "npm run build", "registry": "node scripts/registry.mjs && npx -y shadcn@latest build -o r" },
   "peerDependencies": { "react": ">=18" },
   "devDependencies": { "@types/react": "^19", "react": "^19", "tsup": "^9.0.0", "typescript": "^6.0.3" }
 }
